@@ -24,6 +24,23 @@ export const isTenderAwarded = (tender) =>
 
 export const tenders = [
     {
+        id: 'tender-011',
+        status: 'active',
+        title: 'Empanelment / Procurement of Cloud Infrastructure, GPU Computing, AI Services, Enterprise Software and Specialised Computing Solutions',
+        description:
+            'On behalf of the IITM Bodhan-AI Foundation, offers are invited for the Empanelment / Procurement of Cloud Infrastructure, GPU Computing, AI Services, Enterprise Software and Specialised Computing Solutions, conforming to the specifications in Annexure A. The engagement covers payment and billing administration of Bodhan’s software and cloud subscriptions, and billing administration of its Google Cloud Platform account, as set out in the Scope of Work and Schedule A. Bids will be evaluated on a Quality cum Cost Based System (80% technical, 20% financial), and the top three bidders may be empanelled. As per Government of India order, only Class-I and Class-II Local Suppliers are eligible to participate. Bids must be submitted under a two-bid system (Technical and Financial bids in separate sealed covers), exclusive of taxes and duties, by 15th December 2026, 4:00 PM via the Bodhan AI website or as a hard copy received at the Bodhan office, IIT Madras Research Park, Chennai.',
+        publishedDate: '2026-12-01',
+        closingDate: '2026-12-15',
+        closingTime: '16:00 IST',
+        documents: [
+            {
+                name: 'Empanelment / Procurement of Cloud Infrastructure, GPU Computing, AI Services, Enterprise Software and Specialised Computing Solutions Tender Document',
+                url: '/tenders/tender-011-cloud-infrastructure-gpu-ai-services.pdf',
+                previewUrl: '/tenders/tender-011-cloud-infrastructure-gpu-ai-services.pdf',
+            },
+        ],
+    },
+    {
         id: 'tender-010',
         status: 'active',
         title: 'Concurrent Evaluation Services for the Bodhan AI Literacy Programme for Teachers',
