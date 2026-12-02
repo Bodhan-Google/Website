@@ -24,6 +24,23 @@ export const isTenderAwarded = (tender) =>
 
 export const tenders = [
     {
+        id: 'tender-012',
+        status: 'active',
+        title: 'Video Translation of Educational Content',
+        description:
+            'On behalf of the IITM Bodhan-AI Foundation, offers are invited for Video Translation of Educational Content, conforming to the specifications in Annexure A. The current engagement is AI/ML-led video translation into English of 333 hours of JEE preparation video content provided by the Ministry of Education, covering video transcription, translation, voice-over and subtitling, with optional proofreading and editing. The work may be extended in batches over a 36-month contract period (6,000 to 8,000 hours), and may later cover all 22 Scheduled Languages. Bids will be evaluated on a Quality cum Cost Based System (70% technical, 30% financial). As per Government of India order, only Class-I and Class-II Local Suppliers are eligible to participate. Bids must be submitted under a two-bid system (Technical and Financial bids in separate sealed covers), exclusive of taxes and duties, by 9th December 2026, 3:00 PM via the Bodhan AI website or as a hard copy received at the Bodhan office, IIT Madras Research Park, Chennai. EMD of 3% of the tender value applies.',
+        publishedDate: '2026-12-02',
+        closingDate: '2026-12-09',
+        closingTime: '15:00 IST',
+        documents: [
+            {
+                name: 'Video Translation of Educational Content Tender Document',
+                url: '/tenders/tender-012-video-translation-educational-content.pdf',
+                previewUrl: '/tenders/tender-012-video-translation-educational-content.pdf',
+            },
+        ],
+    },
+    {
         id: 'tender-011',
         status: 'active',
         title: 'Empanelment / Procurement of Cloud Infrastructure, GPU Computing, AI Services, Enterprise Software and Specialised Computing Solutions',
