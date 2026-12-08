@@ -24,6 +24,23 @@ export const isTenderAwarded = (tender) =>
 
 export const tenders = [
     {
+        id: 'tender-013',
+        status: 'active',
+        title: 'Compute and Storage Services',
+        description:
+            'On behalf of the IITM Bodhan-AI Foundation, offers are invited for Compute and Storage Services, conforming to the Technical Specification in Annexure A, Sections 1 to 4. The requirement covers cloud virtual machines, object storage (300 TB), disk volumes, managed databases and L40S GPU nodes, hosted entirely in data centres located in India, to support Bodhan\u2019s Indian-language AI programmes and data collection initiatives. Service levels include 99.95% availability for inference and 99% for training, 99.9999% data durability, defined recovery objectives, 48-hour security patching, 180-day audit log retention and a real-time utilisation and service-level dashboard. Unit prices must hold for at least 36 months, with billing monthly on actual usage. Bids will be evaluated on a Quality cum Cost Based System (70% technical, 30% financial). As per Government of India order, only Class-I and Class-II Local Suppliers are eligible to participate. Bids must be submitted under a two-bid system (Technical and Financial bids), exclusive of taxes and duties, by 14th December 2026, 3:00 PM via the Bodhan AI website. EMD of 3% of the tender value applies.',
+        publishedDate: '2026-12-07',
+        closingDate: '2026-12-14',
+        closingTime: '15:00 IST',
+        documents: [
+            {
+                name: 'Compute and Storage Services Tender Document',
+                url: '/tenders/tender-013-compute-and-storage-services.pdf',
+                previewUrl: '/tenders/tender-013-compute-and-storage-services.pdf',
+            },
+        ],
+    },
+    {
         id: 'tender-012',
         status: 'active',
         title: 'Video Translation of Educational Content',
