@@ -24,6 +24,23 @@ export const isTenderAwarded = (tender) =>
 
 export const tenders = [
     {
+        id: 'tender-014',
+        status: 'active',
+        title: 'Empanelment for Bodhan Brand and Demo Films',
+        description:
+            'On behalf of the IITM Bodhan-AI Foundation, offers are invited for Empanelment for Bodhan Brand and Demo films, conforming to the Scope of Work in Annexure A. Agencies are invited to propose creative, technical and commercial approaches for three assignments: an animated Tutor Bot product demonstration series for teachers and students; an HR and employer branding film of about 4 to 5 minutes, shot over 2 to 3 days at IIT Madras, Chennai; and a national AI Literacy film with accompanying reels, filmed across 28 states with one visit per state. Each assignment requires its own proposed scope, execution plan, deliverables and itemised quotation. Bids will be evaluated on a Quality cum Cost Based System (70% technical, 30% financial), with a minimum qualifying technical score of 70%. As per Government of India order, only Class-I and Class-II Local Suppliers are eligible to participate. Bids must be submitted under a two-bid system (Technical and Financial bids), exclusive of taxes and duties, by 29th December 2026, 3:00 PM via the Bodhan AI website. Pre-bid queries may be sent to tenders@bodhan.ai by 23rd December 2026, 3:00 PM. EMD of 3% of the tender value applies; eligible MSEs and DPIIT-recognised startups may submit a Bid Securing Declaration instead.',
+        publishedDate: '2026-12-09',
+        closingDate: '2026-12-29',
+        closingTime: '15:00 IST',
+        documents: [
+            {
+                name: 'Empanelment for Bodhan Brand and Demo Films Tender Document',
+                url: '/tenders/tender-014-brand-and-demo-films.pdf',
+                previewUrl: '/tenders/tender-014-brand-and-demo-films.pdf',
+            },
+        ],
+    },
+    {
         id: 'tender-013',
         status: 'active',
         title: 'Compute and Storage Services',
