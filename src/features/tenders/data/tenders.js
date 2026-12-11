@@ -24,6 +24,23 @@ export const isTenderAwarded = (tender) =>
 
 export const tenders = [
     {
+        id: 'tender-015',
+        status: 'active',
+        title: 'Empanelment of Technology Services Partners for Managed Product Teams and Senior Specialist Roles',
+        description:
+            'On behalf of the IITM Bodhan-AI Foundation, offers are invited for the Empanelment of Technology Services Partners for Managed Product Teams and Senior Specialist Roles, conforming to the eligibility criteria, scope of work and evaluation criteria in Annexure A. Bodhan AI seeks established technology services companies with a proven software product engineering and AI-driven delivery practice to partner in two ways, bid as separate Lots: Lot 1, a self-managed team to run and evolve the TutorBot and YuvaMitra AI products; and Lot 2, senior specialists (Technical Architect, Programme Manager, and Product Owner / Product Manager roles) working inside Bodhan AI\'s own teams. Empanelment is for a minimum of 12 months, extendable on performance, and is not restricted to the current Lots. Work is on-site at IIT Madras Research Park, Chennai. Bids will be evaluated on a Quality cum Cost Based System, with a minimum qualifying technical score of 75%. As per Government of India order, only Class-I and Class-II Local Suppliers are eligible to participate. Bids must be submitted under a two-bid system (separate Technical and Financial bids for each Lot), exclusive of taxes and duties, by 17th December 2026, 4:00 PM via the Bodhan AI website. Pre-bid queries may be sent to tenders@bodhan.ai. EMD of 3% of the Lot\'s estimated value applies; eligible MSEs and DPIIT-recognised startups may submit a Bid Securing Declaration instead.',
+        publishedDate: '2026-12-11',
+        closingDate: '2026-12-17',
+        closingTime: '16:00 IST',
+        documents: [
+            {
+                name: 'Empanelment of Technology Services Partners Tender Document',
+                url: '/tenders/tender-015-technology-services-partners.pdf',
+                previewUrl: '/tenders/tender-015-technology-services-partners.pdf',
+            },
+        ],
+    },
+    {
         id: 'tender-014',
         status: 'active',
         title: 'Empanelment for Bodhan Brand and Demo Films',
