@@ -24,6 +24,40 @@ export const isTenderAwarded = (tender) =>
 
 export const tenders = [
     {
+        id: 'tender-017',
+        status: 'active',
+        title: 'Engagement of a Law Firm for Legal Retainer Services',
+        description:
+            'On behalf of the IITM Bodhan-AI Foundation, offers are invited for the Engagement of a Law Firm for Legal Retainer Services, conforming to the scope of work in Annexure A. Bodhan AI seeks a law firm for day-to-day legal advice on contracts and partnerships (NDAs, MoUs, data processing, SaaS, cloud and model-hosting agreements), AI model, API and data licensing, intellectual property, public procurement, Section 8 company and CSR matters, and employment and HR policies, together with a reviewed set of standard templates within 60 days of award. The engagement is a fixed monthly retainer covering up to 10 documents a month, with unit rates for additional reviews, fresh drafts, formal opinions and copyright or trademark filings, for one year, extendable by up to one year. Bids will be evaluated on a Quality cum Cost Based System (70% technical, 30% financial), with a minimum qualifying technical score of 80%. As per Government of India order, only Class-I and Class-II Local Suppliers are eligible to participate. Bids must be submitted under a two-bid system (Technical and Financial bids), exclusive of taxes and duties, by 12th January 2027, 4:00 PM via the Bodhan AI website. Pre-bid queries may be sent to tenders@bodhan.ai by 31st December 2026, 5:00 PM. EMD of 2% of the estimated value applies; eligible MSEs and DPIIT-recognised startups may submit a Bid Securing Declaration instead.',
+        publishedDate: '2026-12-23',
+        closingDate: '2027-01-12',
+        closingTime: '16:00 IST',
+        documents: [
+            {
+                name: 'Engagement of a Law Firm for Legal Retainer Services Tender Document',
+                url: '/tenders/tender-017-legal-retainer-services.pdf',
+                previewUrl: '/tenders/tender-017-legal-retainer-services.pdf',
+            },
+        ],
+    },
+    {
+        id: 'tender-016',
+        status: 'active',
+        title: 'Engagement of a Law Firm for DPDP Act Compliance',
+        description:
+            'On behalf of the IITM Bodhan-AI Foundation, offers are invited for the Engagement of a Law Firm for DPDP Act Compliance, conforming to the scope of work in Annexure A. Bodhan AI seeks a law firm to advise on and document the compliance of its products and operations with the Digital Personal Data Protection Act, 2023 and the DPDP Rules, 2025. Stage 1 (firm order) covers Bodhan AI\'s foundations and the Bodhan Classrooms product: data inventory, roles and legal basis, children\'s data and parental consent, notices and rights, processor contracts, governance policies, a Data Protection Impact Assessment and readiness briefings, to be accepted by 30th April 2027. Stage 2 offers four optional, separately priced product modules. The contract is for one year, extendable by up to one year. Bids will be evaluated on a Quality cum Cost Based System (70% technical, 30% financial), with a minimum qualifying technical score of 80%. As per Government of India order, only Class-I and Class-II Local Suppliers are eligible to participate. Bids must be submitted under a two-bid system (Technical and Financial bids), exclusive of taxes and duties, by 12th January 2027, 4:00 PM via the Bodhan AI website. Pre-bid queries may be sent to tenders@bodhan.ai by 31st December 2026, 5:00 PM. EMD of 2% of the estimated value applies; eligible MSEs and DPIIT-recognised startups may submit a Bid Securing Declaration instead.',
+        publishedDate: '2026-12-23',
+        closingDate: '2027-01-12',
+        closingTime: '16:00 IST',
+        documents: [
+            {
+                name: 'Engagement of a Law Firm for DPDP Act Compliance Tender Document',
+                url: '/tenders/tender-016-dpdp-act-compliance.pdf',
+                previewUrl: '/tenders/tender-016-dpdp-act-compliance.pdf',
+            },
+        ],
+    },
+    {
         id: 'tender-015',
         status: 'active',
         title: 'Empanelment of Technology Services Partners for Managed Product Teams and Senior Specialist Roles',
