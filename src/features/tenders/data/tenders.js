@@ -106,6 +106,11 @@ export const tenders = [
                 url: '/tenders/tender-013-compute-and-storage-services.pdf',
                 previewUrl: '/tenders/tender-013-compute-and-storage-services.pdf',
             },
+            {
+                name: 'Corrigendum No. 1 to Compute and Storage Services',
+                url: '/tenders/tender-013-corrigendum-1.pdf',
+                previewUrl: '/tenders/tender-013-corrigendum-1.pdf',
+            },
         ],
     },
     {
